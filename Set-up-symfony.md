@@ -6,8 +6,13 @@ Welcome to the doc set up sample project with symfony wiki!
 * Step 3 c:\projects\> php symfony
 
 ### Create new project 
-* c:\projects\> php symfony new my_project_name
+* c:\projects\> php symfony new blog
 * Folow link http://symfony.com/doc/current/best_practices/creating-the-project.html
+
+### Run website
+* c:\projects\> php symfony new blog
+* c:\projects\> cd blog
+* c:\projects\blog\> php app/console server:run
 
 ###  Create controller 
 
