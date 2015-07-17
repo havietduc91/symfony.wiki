@@ -105,4 +105,30 @@ Generating Entity Getters and Setters in Symfony / Doctrine ORM
 ```
 php app/console doctrine:generate:entities AppBundle:Product
 ```
+Then, Entity Product auto add
+
+```
+/**
+     * Set name
+     *
+     * @param string $name
+     * @return Product
+     */
+    public function setName($name)
+    {
+        $this->name = $name;
+
+        return $this;
+    }
+
+    /**
+     * Get name
+     *
+     * @return string 
+     */
+    public function getName()
+    {
+        return $this->name;
+    }
+```
 
