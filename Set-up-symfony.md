@@ -14,7 +14,7 @@ Welcome to the doc set up sample project with symfony wiki!
 * c:\projects\> cd blog
 * c:\projects\blog\> php app/console server:run
 
-Run link http://127.0.0.1:8000/
+Run link http://127.0.0.1:8000/app/example => Home page
 
 ###  Create controller 
 
