@@ -9,10 +9,12 @@ Welcome to the doc set up sample project with symfony wiki!
 * c:\projects\> php symfony new blog
 * Folow link http://symfony.com/doc/current/best_practices/creating-the-project.html
 
-### Run website
+### Running the Symfony Application
 * c:\projects\> php symfony new blog
 * c:\projects\> cd blog
 * c:\projects\blog\> php app/console server:run
+
+Run link http://127.0.0.1:8000/
 
 ###  Create controller 
 
