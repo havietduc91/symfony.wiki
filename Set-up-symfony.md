@@ -7,3 +7,21 @@ Welcome to the doc set up sample project with symfony wiki!
 
 # Create new project 
 * c:\projects\> php symfony new my_project_name
+* Folow link http://symfony.com/doc/current/best_practices/creating-the-project.html
+
+# Create controller 
+
+```
+// src/AppBundle/Controller/HelloController.php
+namespace AppBundle\Controller;
+
+use Symfony\Component\HttpFoundation\Response;
+
+class HelloController
+{
+    public function indexAction($name)
+    {
+        return new Response('<html><body>Hello '.$name.'!</body></html>');
+    }
+}
+```
