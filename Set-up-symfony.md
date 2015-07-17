@@ -29,7 +29,8 @@ class HelloController
 ### Creat new route 
 
 ```
-show:
-    path:     /home/{name}
+show_name:
+    path:     /show/{name}
     defaults: { _controller: 'AppBundle\Controller\HelloController::indexAction', ignoreAuth: true }
 ```
+As a result, a URL like /show/havietduc will now properly match the show_name route with parameter $name
