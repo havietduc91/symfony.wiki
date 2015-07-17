@@ -1,4 +1,4 @@
-Welcome to the symfony wiki!
+Welcome to the doc set up sample project with symfony wiki!
 
 # Set up symfony 
 * Step 1 c:\> php -r "readfile('http://symfony.com/installer');" > symfony
